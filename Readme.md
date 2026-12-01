@@ -102,6 +102,18 @@ Examines demand fluctuations and pricing elasticity across **Festive**, **Summer
 
 ---
 
+## 📂 Dataset Files
+
+This project uses the following six CSV datasets for data cleaning, transformation, analysis, and dashboard development.
+
+1. 📄 [Dataset 1 – myntra_festive_orders.csv](https://drive.google.com/file/d/1iySJWMq4GyN2CysmPudPmDvrMicoLH_r/view?usp=sharing)
+2. 📄 [Dataset 2 –  myntra_orders_masters.csv](https://drive.google.com/file/d/1t9z0zwLZ4uE9DTreoBrPI2yfIQBIyJtS/view?usp=sharing)
+3. 📄 [Dataset 3 – myntra_products_catlog.csv](https://drive.google.com/file/d/1hiGoRuK9VS6qDr9v0Aoi5R1JobUSB-Jq/view?usp=sharing)
+4. 📄 [Dataset 4 – myntra_summer_orders.csv](https://drive.google.com/file/d/1NKO3QMTSn4gHn1TXbxOnNkC3VGfvTAJl/view?usp=sharing)
+5. 📄 [Dataset 5 – myntra_web_catlog.csv](https://drive.google.com/file/d/1gNMiNGCzmraT3fXFx-IR2gv_PdzRLdcO/view?usp=sharing)
+6. 📄 [Dataset 6 – myntra_winters_orders.csv](https://drive.google.com/file/d/1FBa0yRe-q_Ljxo2l1FR8boki5q166yrQ/view?usp=sharing)
+
+All datasets are included in this repository and are available for download and reference.
 ## 🛠️ Tools & Technologies Used
 * **Visualization & BI:** Microsoft Power BI Desktop
 * **Data Modeling & ETL:** Power Query (M Language), Star Schema Modeling
