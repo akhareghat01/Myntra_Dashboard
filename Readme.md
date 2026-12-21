@@ -114,6 +114,10 @@ This project uses the following six CSV datasets for data cleaning, transformati
 6. 📄 [Dataset 6 – myntra_winters_orders.csv](https://drive.google.com/file/d/1FBa0yRe-q_Ljxo2l1FR8boki5q166yrQ/view?usp=sharing)
 
 All datasets are included in this repository and are available for download and reference.
+
+Project Explaination Video Link :
+Myntra_Dashboard (https://drive.google.com/file/d/1gumj1tz4TUPu0rqr_P5zZ2k3Kf6X8J5_/view?usp=sharing)
+
 ## 🛠️ Tools & Technologies Used
 * **Visualization & BI:** Microsoft Power BI Desktop
 * **Data Modeling & ETL:** Power Query (M Language), Star Schema Modeling
